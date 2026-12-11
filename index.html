@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Umair – Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Muhammad Umair, a BS Computer Science student at University of Peshawar. Dark glass-style page with orange accents: profile card, stats, about, education, projects, certificates, achievements, video slider and contact details.">
+<link rel="icon" type="image/webp" href="images/logo.webp">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>var t="dark";try{t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}document.documentElement.dataset.theme=t</script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0d0d;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.1);--tx:#f4f1ee;--mut:#a39d98;--or:#ff6a00;--or2:#ff9a3c;--grid:rgba(255,255,255,.05);--acct:#ff9a3c;--soft:rgba(255,255,255,.07);--nav:rgba(14,13,13,.7);--pop:rgba(20,18,18,.75);--g1:#7a3200;--g2:#3a1700;--wa:#7dffa8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:radial-gradient(900px 600px at 85% -10%,var(--g1) 0,transparent 60%),radial-gradient(700px 500px at -10% 40%,var(--g2) 0,transparent 60%),var(--bg);background-attachment:fixed;color:var(--tx);font-family:Manrope,system-ui,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--or),var(--or2));z-index:30}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;padding:12px 20px;background:var(--nav);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);overflow-x:auto}
+nav b{margin-right:auto;white-space:nowrap}
+nav a{padding:6px 12px;border-radius:99px;color:var(--mut);font-size:14px;white-space:nowrap}
+nav a:hover{background:var(--card);color:var(--tx)}
+section{max-width:1150px;margin:0 auto;padding:70px 20px 10px}
+h2{font-size:clamp(26px,4vw,38px);margin:0 0 24px;font-weight:800}
+.hi{display:inline-block;vertical-align:-4px;margin-right:10px;line-height:0}
+.ic{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;flex:none}
+.row i svg{display:block}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:26px;backdrop-filter:blur(16px);padding:22px}
+.hero{display:grid;grid-template-columns:300px 1fr 300px;gap:18px;align-items:stretch;padding-top:40px}
+.ava{width:110px;height:110px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--or),#7a2e00);border:4px solid #fff2}
+.ava img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.c{text-align:center}.mut{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+.chip{padding:4px 12px;border-radius:99px;background:var(--soft);font-size:13px}
+.row{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px;word-break:break-word}
+.row i{font-style:normal;width:34px;height:34px;flex:none;border-radius:50%;background:var(--soft);display:grid;place-items:center}
+.row small{display:block;color:var(--mut);font-size:12px}
+.mid{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:30px 20px}
+.mid h1{font-size:clamp(40px,7vw,76px);line-height:1.02;margin:0 0 14px;font-weight:800;letter-spacing:-1.5px}
+.mid h1 span{background:linear-gradient(90deg,var(--or),var(--or2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.btn{padding:11px 22px;border-radius:99px;font-weight:600;border:1px solid var(--line);background:var(--card);transition:.25s;display:inline-block}
+.btn.p{background:linear-gradient(135deg,var(--or),var(--or2));color:#1a0b00;border:0}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px #ff6a0040}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat div{background:var(--soft);border-radius:20px;padding:14px}
+.stat div:first-child{background:#fff;color:#111}
+.stat strong{display:block;font-size:26px;font-weight:800}
+.stat small{color:var(--mut)}.stat div:first-child small{color:#666}
+.sp{width:100%;height:70px;margin-top:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tl{border-left:2px solid var(--or);padding-left:18px;margin-left:6px}
+.tl .glass{margin-bottom:14px}
+.sk{margin:12px 0}.sk div{height:8px;border-radius:9px;background:var(--soft);overflow:hidden}.sk i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--or),var(--or2));transition:width 1.4s ease}
+.sk p{display:flex;justify-content:space-between;margin:0 0 4px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.proj{display:flex;flex-direction:column;gap:10px;transition:.3s}
+.proj:hover{transform:translateY(-6px);border-color:var(--or)}
+.thumb{height:140px;border-radius:18px;background:linear-gradient(135deg,#ff6a00,#3a1500);display:grid;place-items:center;font-size:36px;font-weight:800}
+.proj h3{margin:0}.proj p{margin:0;color:var(--mut);font-size:14px;flex:1}
+.proj a.btn{text-align:center;font-size:14px;padding:9px}
+.off{opacity:.5;pointer-events:none}
+.slider{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--line);aspect-ratio:16/8;min-height:220px}
+.track{display:flex;height:100%;transition:transform .8s cubic-bezier(.7,0,.2,1)}
+.slide{min-width:100%;position:relative;display:grid;place-items:center;background:linear-gradient(135deg,#2a1200,#ff6a00 160%)}
+.slide video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide span{position:relative;font-weight:800;font-size:clamp(18px,3vw,30px);text-shadow:0 2px 12px #000a;padding:0 16px;text-align:center}
+.dots{position:absolute;bottom:12px;left:0;right:0;display:flex;gap:8px;justify-content:center}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:#fff6;cursor:pointer;padding:0}
+.dots button.on{background:var(--or);width:26px;border-radius:9px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+footer{text-align:center;color:var(--mut);padding:50px 20px 40px;font-size:14px}
+:focus-visible{outline:2px solid var(--or2);outline-offset:3px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.mid{order:-1}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.track{transition:none}}
+
+.brand{display:flex;align-items:center;gap:10px}.brand span{color:var(--or)}
+.logo{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #d4a64a;box-shadow:0 0 14px #ff6a0055}
+.ava{width:120px;height:120px;border:3px solid #d4a64a;box-shadow:0 0 28px #ff6a0055;overflow:hidden;background:#000}
+.stage{position:relative;height:clamp(300px,42vw,420px);margin:-10px -10px 8px;border-radius:22px;background:radial-gradient(60% 55% at 50% 45%,#ff6a0066,transparent 70%),linear-gradient(180deg,#ffffff0a,#ff6a001a);overflow:hidden}
+.stage::before{content:"";position:absolute;left:50%;top:8%;width:62%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;border:1px solid #ff6a0066;box-shadow:0 0 60px #ff6a0040 inset}
+.me{position:absolute;left:50%;bottom:0;height:100%;transform:translateX(-50%);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent);animation:fl 6s ease-in-out infinite}
+.badge{position:absolute;padding:8px 14px;border-radius:16px;background:var(--pop);backdrop-filter:blur(10px);border:1px solid var(--line);font-size:13px;text-align:left}
+.badge b{display:block;color:var(--acct);font-size:17px}
+.b1{left:4%;top:18%}.b2{right:4%;bottom:22%}
+.mid h1{font-size:clamp(32px,5vw,54px);margin-bottom:10px}
+@keyframes fl{50%{transform:translateX(-50%) translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.me{animation:none}}
+
+.slider{aspect-ratio:auto;height:clamp(460px,80vh,720px);background:radial-gradient(70% 60% at 50% 40%,#ff6a0040,#0e0d0d)}
+.slide{padding:14px;background:transparent}
+.slide video{position:relative;inset:auto;height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:20px;box-shadow:0 20px 60px #000b;background:#000}
+.slide span{position:absolute;top:18px;left:18px;font-size:15px;padding:6px 14px;border-radius:99px;background:var(--pop);backdrop-filter:blur(10px);text-shadow:none}
+.snd{position:absolute;top:16px;right:16px;z-index:5;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--pop);backdrop-filter:blur(10px);color:var(--tx);font:600 14px Manrope,system-ui,sans-serif;cursor:pointer}
+.snd:hover{border-color:var(--or)}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/3;cursor:zoom-in;border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal .ph{grid-column:1/-1;aspect-ratio:16/6;display:grid;place-items:center;color:var(--mut);background:linear-gradient(135deg,#2a1200,#0e0d0d);border-radius:16px;border:1px dashed var(--line)}
+@media(max-width:600px){.gal{grid-template-columns:1fr 1fr}}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:none;place-items:center;padding:16px;cursor:zoom-out}#lb.on{display:grid}#lb img{max-width:100%;max-height:92vh;border-radius:14px}
+
+#cg{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.zoom{margin:0 0 4px;border-radius:16px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+.zoom img{width:100%;display:block;transition:transform .5s}.zoom:hover img{transform:scale(1.03)}
+
+.thumb{background:linear-gradient(135deg,var(--tc,#ff6a00),#1a0b00)}
+.plogo{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #d4a64a;box-shadow:0 8px 30px #0009;background:#000}
+.mono{display:grid;place-items:center;font-weight:800;font-size:30px;letter-spacing:1px;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+
+.marquee{overflow:hidden;border-block:1px solid var(--line);margin-top:54px;padding:14px 0;background:linear-gradient(90deg,#ffffff05,#ffffff0e,#ffffff05);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mtrack{display:flex;align-items:center;gap:28px;width:max-content;animation:mq 32s linear infinite}
+.mtrack span{font-size:clamp(22px,4vw,36px);font-weight:800;white-space:nowrap;background:linear-gradient(90deg,#ff6a00,#ffd23c,#ff3d81,#7c5cff,#19c3ff,#2ee59d,#ff6a00);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:cc 7s linear infinite}
+.mtrack b{font-size:20px;color:var(--or);animation:hu 7s linear infinite}
+@keyframes mq{to{transform:translateX(calc(-50% - 14px))}}
+@keyframes cc{to{background-position:300% 0}}
+@keyframes hu{to{filter:hue-rotate(360deg)}}
+.btn.wa{border-color:#25d366;color:var(--wa)}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:25;box-shadow:0 8px 24px #0009;transition:transform .25s}
+.fab:hover{transform:scale(1.1)}
+@media(prefers-reduced-motion:reduce){.mtrack,.mtrack span,.mtrack b{animation:none}}
+
+.gal.one{grid-template-columns:1fr}.gal.one figure{aspect-ratio:16/9}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pl{padding:0;overflow:hidden;transition:.3s}.pl:hover{transform:translateY(-6px);border-color:var(--or)}
+.pph{height:210px;overflow:hidden;background:linear-gradient(135deg,#2a1200,#0e0d0d)}
+.pph img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .6s}.pl:hover .pph img{transform:scale(1.07)}
+.pph.uni{display:grid;place-items:center;background:linear-gradient(135deg,#0B4F6C,#0e0d0d)}
+.pin{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.pin h3{margin:0;font-size:18px}.pin small{letter-spacing:2px}
+@media(max-width:900px){.places{grid-template-columns:1fr}}
+
+body{transition:background-color .4s,color .4s}.glass,nav{transition:background-color .4s,border-color .4s}
+:root[data-theme="light"]{--bg:#fbf6f1;--card:rgba(255,255,255,.75);--line:rgba(60,30,10,.13);--tx:#241a14;--mut:#6d625a;--or:#f26200;--or2:#ff8a2b;--grid:rgba(60,30,10,.07);--acct:#c24e00;--soft:rgba(60,30,10,.07);--nav:rgba(251,246,241,.82);--pop:rgba(255,255,255,.88);--g1:#ffd9bd;--g2:#ffe6d1;--wa:#0f8a3e;color-scheme:light}
+:root[data-theme="light"] .glass{box-shadow:0 10px 34px #8a4a1f1a}
+.tgf{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;width:70px;height:38px;border-radius:99px;border:1px solid var(--line);background:var(--pop);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);cursor:pointer;padding:0 10px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 8px 24px #0005;color:var(--tx)}
+.tgf::before{content:"";position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--or2));transform:translateX(32px);transition:transform .35s cubic-bezier(.6,0,.2,1)}
+:root[data-theme="light"] .tgf::before{transform:none}
+.tgf span{position:relative;z-index:1;font-size:15px;line-height:1;opacity:.5;transition:opacity .3s}
+.tgf .mn,:root[data-theme="light"] .tgf .sn{opacity:1}
+:root[data-theme="light"] .tgf .mn{opacity:.5}
+.stage::before{display:none;left:0;right:0;margin-inline:auto;top:6%;width:min(70%,380px);transform:none;border:0;box-shadow:none;background:conic-gradient(#ff6a00,#ffd23c,#2ee59d,#19c3ff,#7c5cff,#ff3d81,#ff6a00);-webkit-mask:radial-gradient(farthest-side,#0000 calc(100% - 7px),#000 calc(100% - 6px));mask:radial-gradient(farthest-side,#0000 calc(100% - 7px),#000 calc(100% - 6px));animation:sp 6s linear infinite,hr 9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes hr{from{filter:hue-rotate(0deg) drop-shadow(0 0 12px #ff6a00aa)}to{filter:hue-rotate(360deg) drop-shadow(0 0 12px #ff6a00aa)}}
+@media(prefers-reduced-motion:reduce){.stage::before{animation:none}}
+
+html.loading,html.loading body{overflow:hidden}
+html.loading .hero .rv{opacity:0!important;transform:translateY(40px)!important}
+html.loading .mid>*,html.loading .stage *,html.loading .stage::after,html.loading .me,html.loading .mid h1{animation-play-state:paused}
+#ld{position:fixed;inset:0;z-index:100;display:grid;place-items:center;color:var(--tx);animation:ldfail 0s 10s forwards}
+@keyframes ldfail{to{visibility:hidden;pointer-events:none}}
+.ld-half{position:absolute;left:0;right:0;height:50.3%;background:var(--bg);transition:transform .6s cubic-bezier(.77,0,.18,1) .1s}
+.ld-half.a{top:0}.ld-half.b{bottom:0}
+#ld.out .ld-half.a{transform:translateY(-101%)}#ld.out .ld-half.b{transform:translateY(101%)}
+.ld-stage{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;padding:20px;width:100%;transition:opacity .3s,transform .5s}
+#ld.out .ld-stage{opacity:0;transform:scale(1.1)}
+.ld-logo{position:relative;width:78px;height:78px;display:grid;place-items:center}
+.ld-logo img{width:62px;height:62px;border-radius:50%;object-fit:cover;border:2px solid #d4a64a;background:#000;animation:ldin .5s cubic-bezier(.2,.9,.2,1) both}
+@keyframes ldin{from{opacity:0;transform:scale(.3) rotate(-120deg)}to{opacity:1;transform:none}}
+.ld-logo i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 0 50%,#ff6a00,#ffd23c,#2ee59d,#19c3ff,#7c5cff,#ff3d81);-webkit-mask:radial-gradient(farthest-side,#0000 calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,#0000 calc(100% - 3px),#000 calc(100% - 2px));animation:sp 1s linear infinite,hr 4s linear infinite}
+.ld-bar{width:min(540px,92vw);height:5px;border-radius:9px;background:var(--soft);overflow:hidden}
+.ld-bar i{display:block;height:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#ff6a00,#ffd23c,#2ee59d,#19c3ff,#7c5cff,#ff3d81)}
+.ld-pct{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--acct);letter-spacing:1px}
+@media(prefers-reduced-motion:reduce){.ld-logo i{animation:none}}
+/* hero photo motion */
+.stage{background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/28px 28px,radial-gradient(60% 55% at 50% 45%,#ff6a0066,transparent 70%),linear-gradient(180deg,#ffffff0a,#ff6a001a)}
+.me{-webkit-mask-image:linear-gradient(#000 72%,transparent 97%);mask-image:linear-gradient(#000 72%,transparent 97%);animation:meIn 1.2s cubic-bezier(.2,.9,.2,1) .15s both,fl 6s ease-in-out 1.5s infinite;translate:calc(var(--mx,0)*-10px) calc(var(--my,0)*-8px);transition:translate .25s ease-out}
+@keyframes meIn{from{opacity:0;transform:translateX(-50%) translateY(50px) scale(.88);clip-path:inset(100% 0 0 0);filter:blur(6px)}to{opacity:1;transform:translateX(-50%);clip-path:inset(0);filter:none}}
+.stage::after{content:"";position:absolute;left:0;right:0;top:100%;height:3px;z-index:3;pointer-events:none;background:linear-gradient(90deg,transparent,#ff6a00,#ffd23c,#2ee59d,#19c3ff,transparent);box-shadow:0 0 22px 5px #ff6a0088;animation:scan 1.3s ease-in-out .15s both}
+@keyframes scan{from{top:100%;opacity:1}85%{opacity:1}to{top:0;opacity:0}}
+.badge{animation:pop .6s cubic-bezier(.2,1.4,.4,1) both;animation-delay:.9s;translate:calc(var(--mx,0)*12px) calc(var(--my,0)*12px);transition:translate .25s ease-out}.b2{animation-delay:1.05s}
+@keyframes pop{from{opacity:0;transform:scale(.2) rotate(-20deg)}to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.mid>p,.mid>.btns{animation:up .7s ease both}
+.mid>p:nth-of-type(1){animation-delay:.7s}.mid>p:nth-of-type(2){animation-delay:1.3s}.mid>.btns{animation-delay:1.5s}
+.mid h1{animation:typ 1s steps(15) .85s both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+@keyframes typ{from{clip-path:inset(-8px 100% -8px 0)}to{clip-path:inset(-8px -8px -8px 0)}}
+@media(prefers-reduced-motion:reduce){.me,.stage::after,.badge,.mid>p,.mid>.btns,.mid h1{animation:none}}
+</style>
+</head>
+<body>
+<div id="ld" role="status" aria-label="Loading portfolio">
+<div class="ld-half a"></div><div class="ld-half b"></div>
+<div class="ld-stage">
+  <div class="ld-logo"><i></i><img id="ldlogo" alt="" style="visibility:hidden"></div>
+  <div class="ld-bar"><i id="ldbar"></i></div>
+  <div class="ld-pct">loading... <span id="ldn">0</span>%</div>
+</div></div>
+<script>
+(function(){var ld=document.getElementById("ld");if(!ld)return;var root=document.documentElement;root.classList.add("loading");
+document.addEventListener("DOMContentLoaded",function(){var l=document.querySelector(".logo"),im=document.getElementById("ldlogo");if(l&&im){im.onload=function(){im.style.visibility="visible"};im.src=l.src}});
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,rafR=0;
+var n=document.getElementById("ldn"),bar=document.getElementById("ldbar"),start=performance.now(),loaded=document.readyState==="complete",val=0,done=false,MIN=reduce?500:1600,CAP=7000;
+addEventListener("load",function(){loaded=true});
+function finish(){ld.classList.add("out");setTimeout(function(){cancelAnimationFrame(rafR);ld.remove();root.classList.remove("loading")},800)}
+function tick(t){var e=Math.max(0,t-start),target=Math.min(e/MIN,1)*100;if(!loaded&&e<CAP)target=Math.min(target,92);val+=(target-val)*0.2;if(target>=100&&100-val<0.6)val=100;
+n.textContent=Math.round(val);bar.style.transform="scaleX("+val/100+")";if(val>=100&&!done){done=true;setTimeout(finish,350);return}requestAnimationFrame(tick)}
+requestAnimationFrame(tick);
+})();
+</script>
+<div id="bar"></div>
+<nav><b class="brand"><img class="logo" src="images/logo.webp" alt="UK logo">Umair<span>.</span></b><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#videos">Videos</a><a href="#certs">Certificates</a><a href="#awards">Achievements</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+
+<section class="hero" id="top">
+  <aside class="glass rv">
+    <div class="ava"><img src="images/logo.webp" alt="UK logo"></div>
+    <h3 class="c" style="margin:0">Muhammad Umair</h3>
+    <p class="c mut" style="margin:2px 0">BS Computer Science Student</p>
+    <div class="chips"><span class="chip">Web Development</span><span class="chip">Cyber Security</span><span class="chip">Problem Solving</span></div>
+    <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#34A853" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></i><div><small>Phone</small><a href="tel:+923151519261">0315-1519261</a></div></div>
+    <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#25D366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></i><div><small>WhatsApp</small><a href="https://wa.me/923151519261?text=Assalam%20o%20Alaikum%20Umair%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer">0315-1519261</a></div></div>
+    <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#EA4335" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></i><div><small>Email</small><a href="mailto:asosment36@gmail.com">asosment36@gmail.com</a></div></div>
+    <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#F4511E" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></i><div><small>Location</small>Abdara Road, Peshawar</div></div>
+    <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#0A66C2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></i><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/muhammad-umair-25847a407" target="_blank" rel="noopener noreferrer">muhammad-umair-25847a407</a></div></div>
+    <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.22.7.83.57A12 12 0 0 0 12 .3"/></svg></i><div><small>GitHub</small><a href="https://github.com/Umairarz" target="_blank" rel="noopener noreferrer">Umairarz</a></div></div>
+  </aside>
+  <div class="glass mid rv">
+    <div class="stage"><img class="me" src="images/photo.webp" alt="Muhammad Umair"><div class="badge b1">CGPA<b>3.42</b></div><div class="badge b2">Now in<b>7th Semester</b></div></div>
+    <p class="mut" style="margin:0 0 6px">Hello, I’m</p>
+    <h1>Muhammad <span>Umair</span></h1>
+    <p class="mut" style="max-width:520px;margin:0 auto">Computer Science student at University of Peshawar, building clean websites and learning ethical hacking.</p>
+    <div class="btns"><a class="btn p" href="#projects">View my projects</a><a class="btn" href="#contact">Contact me</a></div>
+  </div>
+  <aside class="glass rv">
+    <h3 style="margin:0 0 14px">Quick facts</h3>
+    <div class="stat">
+      <div><small>CGPA</small><strong data-n="3.42" data-d="2">0</strong><small>out of 4.00</small></div>
+      <div><small>Semester</small><strong>7th</strong><small>Enrolled now</small></div>
+      <div><small>Certificates</small><strong data-n="2">0</strong></div>
+      <div><small>Projects</small><strong data-n="4">0</strong></div>
+    </div>
+    <svg class="sp" viewBox="0 0 200 70" preserveAspectRatio="none"><path d="M0 60 C30 55 40 20 70 30 S110 55 140 25 S180 10 200 8" fill="none" stroke="#ff6a00" stroke-width="2.5"/></svg>
+  </aside>
+</section>
+
+<section id="places" style="padding-top:34px"><div class="places">
+  <article class="glass pl rv"><div class="pph"><img id="pimg1" alt="University Public School (UPS)"></div><div class="pin"><small class="mut">SCHOOL</small><h3>University Public School (UPS)</h3><a class="btn p" href="https://share.google/EJXxyUu6kuaI4bj4D" target="_blank" rel="noopener noreferrer">Visit school</a></div></article>
+  <article class="glass pl rv"><div class="pph"><img id="pimg2" alt="Federal Government Degree College for Men, Peshawar"></div><div class="pin"><small class="mut">COLLEGE</small><h3>Federal Government Degree College, Peshawar Cantt</h3><a class="btn p" href="https://www.facebook.com/FGDCP" target="_blank" rel="noopener noreferrer">Visit college</a></div></article>
+  <article class="glass pl rv"><div class="pph"><img id="pimg3" alt="University of Peshawar"></div><div class="pin"><small class="mut">UNIVERSITY</small><h3>University of Peshawar</h3><a class="btn p" href="https://www.uop.edu.pk/" target="_blank" rel="noopener noreferrer">Visit university</a></div></article>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div class="mtrack" id="mq"></div></div>
+
+<section id="about"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#FF6A00" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></span>About me</h2>
+  <div class="glass rv"><p style="margin:0;max-width:75ch">I am Muhammad Umair, a BS Computer Science student in the 7th semester at the University of Peshawar with a CGPA of 3.42/4.00. I build websites, work on a final year project, and I hold a CEH certificate from EC-Council. I also worked one year as a volunteer cashier, which taught me teamwork, honesty and customer service. I speak English and Urdu.</p></div>
+</section>
+
+<section id="education"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#7C5CFF" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg></span>My education</h2>
+  <div class="tl">
+    <div class="glass rv"><h3 style="margin:0">BS Computer Science</h3><p class="mut" style="margin:4px 0">University of Peshawar · Currently in 7th semester</p><b style="color:var(--acct)">CGPA 3.42 / 4.00</b><div class="gal one" id="ugal" style="margin-top:14px"></div><div class="btns" style="justify-content:flex-start;margin-top:14px"><a class="btn p" href="https://www.uop.edu.pk/" target="_blank" rel="noopener noreferrer">Visit university website</a></div></div>
+    <div class="glass rv"><h3 style="margin:0">Intermediate</h3><p class="mut" style="margin:4px 0 14px">Federal Government Degree College, Peshawar Cantt</p><div class="gal" id="gal"></div><div class="btns" style="justify-content:flex-start;margin-top:0"><a class="btn p" href="https://www.facebook.com/FGDCP" target="_blank" rel="noopener noreferrer">Visit college page</a></div></div>
+    <div class="glass rv"><h3 style="margin:0">School</h3><p class="mut" style="margin:4px 0 14px">University Public School (UPS)</p><div class="gal one" id="sgal"></div><div class="btns" style="justify-content:flex-start;margin-top:0"><a class="btn p" href="https://share.google/EJXxyUu6kuaI4bj4D" target="_blank" rel="noopener noreferrer">Visit school page</a><a class="btn" href="https://www.facebook.com/profile.php?id=100063700196233" target="_blank" rel="noopener noreferrer">School on Facebook</a></div></div>
+    <div class="glass rv"><h3 style="margin:0">Volunteer Cashier</h3><p class="mut" style="margin:4px 0">Wawa Mart, Bara Gate · 2024 · 1 year</p></div>
+  </div>
+</section>
+
+<section id="skills"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#FFB300" aria-hidden="true"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg></span>Skills</h2>
+  <div class="two"><div class="glass rv" id="sk1"></div><div class="glass rv" id="sk2"></div></div>
+</section>
+
+<section id="projects"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#FF9A3C" aria-hidden="true"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z"/></svg></span>My projects</h2><div class="grid" id="pg"></div></section>
+
+<section id="videos"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#FF3D81" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 14.5v-9l7 4.5-7 4.5z"/></svg></span>Video showcase</h2>
+  <div class="slider rv" id="sl"><div class="track" id="tr"></div><div class="dots" id="dt"></div><button class="snd" id="snd" type="button">🔇 Tap for sound</button></div>
+</section>
+
+<section id="certs"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#2EE59D" aria-hidden="true"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>Certificates</h2><div class="grid" id="cg"></div></section>
+<section id="awards"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#FFB300" aria-hidden="true"><path d="M19 5h-2V3H7v2H5a2 2 0 0 0-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.01 5.01 0 0 0 11 15.9V19H7v2h10v-2h-4v-3.1a5.01 5.01 0 0 0 3.61-2.96C19.08 12.63 21 10.55 21 8V7a2 2 0 0 0-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg></span>Achievements</h2><div class="grid" id="ag"></div></section>
+
+<section id="cv"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#19C3FF" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 7V3.5L18.5 9H13z"/></svg></span>My CV</h2>
+  <div class="two">
+    <div class="glass rv"><figure class="zoom"><img src="images/cv-preview.webp" alt="Muhammad Umair CV" loading="lazy"></figure></div>
+    <div class="glass rv" style="display:flex;flex-direction:column;gap:12px;justify-content:center">
+      <h3 style="margin:0">Professional CV</h3>
+      <p class="mut" style="margin:0">Updated December 2026. One page with education, certifications, projects, experience and contact details.</p>
+      <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#7C5CFF" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg></i><div>BS Computer Science · CGPA 3.42 / 4.00</div></div>
+      <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#19C3FF" aria-hidden="true"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></i><div>Certified Ethical Hacker (EC-Council) · NAVTTC Cyber Security, Grade A</div></div>
+      <div class="row"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="#FF6A00" aria-hidden="true"><path d="M20 18c1.1 0 2-.9 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg></i><div>4 live websites · 1 year volunteer cashier</div></div>
+      <div class="btns" style="justify-content:flex-start"><button class="btn p" id="dlcv" type="button" style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:inherit;font-weight:600"><span class="ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="#19C3FF" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 7V3.5L18.5 9H13z"/></svg></span>Download CV (PDF)</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact"><h2 class="rv"><span class="hi"><svg viewBox="0 0 24 24" width="30" height="30" fill="#2EE59D" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></span>Contact</h2>
+  <div class="glass rv c"><p style="margin:0 0 16px">Open to cashier and IT opportunities. Let’s talk.</p>
+  <div class="btns"><a class="btn p" style="display:inline-flex;align-items:center;gap:8px" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=asosment36@gmail.com&amp;su=Hello%20Umair" target="_blank" rel="noopener noreferrer"><span class="ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="#EA4335" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></span>Gmail</a><a class="btn" style="display:inline-flex;align-items:center;gap:8px" href="tel:+923151519261"><span class="ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="#34A853" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></span>Call now</a><a class="btn wa" style="display:inline-flex;align-items:center;gap:8px" href="https://wa.me/923151519261?text=Assalam%20o%20Alaikum%20Umair%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer"><span class="ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="#25D366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></span>WhatsApp</a><a class="btn" style="display:inline-flex;align-items:center;gap:8px" href="https://www.linkedin.com/in/muhammad-umair-25847a407" target="_blank" rel="noopener noreferrer"><span class="ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="#0A66C2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span>LinkedIn</a><a class="btn" style="display:inline-flex;align-items:center;gap:8px" href="https://github.com/Umairarz" target="_blank" rel="noopener noreferrer"><span class="ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="#181717" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.22.7.83.57A12 12 0 0 0 12 .3"/></svg></span>GitHub</a><a class="btn" href="https://umairkhndev.vercel.app" target="_blank" rel="noopener noreferrer">Portfolio</a></div></div>
+</section>
+<button class="tgf" id="tg" type="button" aria-label="Switch between dark and light mode" aria-pressed="false"><span class="sn">☀️</span><span class="mn">🌙</span></button>
+<a class="fab" href="https://wa.me/923151519261?text=Assalam%20o%20Alaikum%20Umair%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3C8.800 3 3 8.700 3 15.800c0 2.500.7 4.800 2 6.800L3 29l6.600-2c1.900 1 4 1.600 6.400 1.600 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm6.500 17.600c-.3.800-1.700 1.500-2.400 1.600-.6.100-1.400.1-2.300-.1-.5-.2-1.200-.4-2-.8-3.500-1.500-5.800-5-6-5.300-.2-.2-1.400-1.900-1.400-3.600s.9-2.500 1.200-2.900c.3-.3.700-.4.900-.4h.7c.2 0 .5-.1.8.6.3.700 1 2.400 1.100 2.600.1.200.1.400 0 .6-.1.200-.2.400-.4.600l-.6.700c-.2.200-.4.400-.2.800.2.400 1 1.600 2.100 2.600 1.400 1.200 2.600 1.600 3 1.800.4.200.6.200.8-.1.2-.3 1-1.200 1.300-1.600.3-.4.5-.3.900-.2.400.1 2.300 1.100 2.700 1.300.4.200.7.300.8.400.1.200.1.900-.2 1.700z"/></svg></a>
+<footer>© 2026 Muhammad Umair · Peshawar, Pakistan</footer>
+
+<script>const DEMO_SRC="videos/showcase.mp4",DEMO_POSTER="videos/showcase-poster.jpg";</script>
+<script>const DEMO2_SRC="videos/fyp-proposal.mp4",DEMO2_POSTER="videos/fyp-proposal-poster.jpg";</script>
+<script>const CERT1="certificates/navttc-cyber-security.webp",CERT2="certificates/ec-council-ceh.webp";</script>
+<script>const CV_PDF="cv/Muhammad_Umair_CV.pdf";</script>
+<script>const SCHOOL_IMG="images/school.webp",COLLEGE_IMG="images/college.webp";</script>
+<script>const UNI_IMG="images/university.webp";</script>
+<script>
+/* ===== EDIT YOUR DATA HERE ===== */
+const skills1=[["HTML / CSS",85],["JavaScript",70],["Python",65]];
+const skills2=[["Ethical Hacking (CEH)",70],["Communication",90],["Customer Service",90]];
+const projects=[
+ {t:"Umair Khan Portfolio",d:"My personal portfolio website: projects, certificates and contact details.",tags:"Portfolio Website",link:"https://umair-khan-portfolio-eta.vercel.app/",uk:true,tc:"#ff6a00"},
+ {t:"Waqas Ali Shah Portfolio",d:"Portfolio website for Waqas Ali Shah, live on Vercel.",tags:"Portfolio Website",link:"https://waqasalishah2.vercel.app/",ini:"WS",c:["#ff9a3c","#7a2e00"],tc:"#ff6a00"},
+ {t:"Dr Amjid Ali Shah Website",d:"Professional website for Dr Amjid Ali Shah, bariatric and laparoscopic surgeon in Peshawar: services, videos and appointment booking.",tags:"Medical Website",link:"https://dramjidali.vercel.app/",ini:"AS",c:["#1a8bb5","#0B4F6C"],tc:"#0B4F6C"},
+ {t:"Naik Amal Shah Portfolio",d:"Portfolio website for Naik Amal Shah, live on Vercel.",tags:"Portfolio Website",link:"https://naikamalshah-portfolio.vercel.app/",ini:"NS",c:["#d4a64a","#6b4a10"],tc:"#8a5a00"}
+];
+const videos=[{t:"My work showcase",src:DEMO_SRC,poster:DEMO_POSTER},{t:"Final year project proposal",src:DEMO2_SRC,poster:DEMO2_POSTER}]; /* add more: {t:"Title",src:"videos/demo2.mp4"} */
+const certs=[
+ {t:"Cyber Security (CEH) – Grade A",d:"NAVTTC · Prime Minister’s Youth Skills Development Program · Corvit Networks, Peshawar · 12 Feb – 20 May 2026",img:CERT1},
+ {t:"Certified Ethical Hacker (C|EH)",d:"EC-Council · Issued 04 Oct 2026 · Renewable 01 Nov 2027",img:CERT2}
+];
+const awards=[["Grade A in Cyber Security","NAVTTC Prime Minister’s Youth Skills Development Program, Peshawar"],["Certified Ethical Hacker (C|EH)","EC-Council certification, issued October 2026"],["CGPA 3.42 / 4.00","Strong academic record at University of Peshawar"],["7th semester","Final stretch of BS Computer Science"],["1 year volunteer cashier","Wawa Mart, Bara Gate, 2024"]];
+/* ================================= */
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sk=a=>a.map(([n,v])=>`<div class="sk"><p><span>${esc(n)}</span><span>${v}%</span></p><div><i data-w="${v}"></i></div></div>`).join("");
+$("sk1").innerHTML=sk(skills1);$("sk2").innerHTML=sk(skills2);
+const btn=(l,t)=>l?`<a class="btn p" href="${esc(l)}" target="_blank" rel="noopener noreferrer">${t}</a>`:`<a class="btn off" href="#" aria-disabled="true">Link coming soon</a>`;
+$("pg").innerHTML=projects.map(p=>`<article class="glass proj rv"><div class="thumb" style="--tc:${p.tc}">${p.uk?`<img class="plogo" src="${document.querySelector(".logo").src}" alt="UK logo">`:`<span class="plogo mono" style="--c1:${p.c[0]};--c2:${p.c[1]}">${esc(p.ini)}</span>`}</div><small class="mut">${esc(p.tags)}</small><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${btn(p.link,"Open project")}</article>`).join("");
+$("cg").innerHTML=certs.map(c=>`<article class="glass proj rv"><figure class="zoom"><img src="${c.img}" alt="${esc(c.t)}" loading="lazy"></figure><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></article>`).join("");
+$("ag").innerHTML=awards.map(a=>`<article class="glass rv"><h3 style="margin:0;color:var(--acct)">${esc(a[0])}</h3><p class="mut" style="margin:6px 0 0">${esc(a[1])}</p></article>`).join("");
+const mediaUrl=s=>{if(!s.startsWith("data:"))return s;try{const b=atob(s.split(",")[1]),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return URL.createObjectURL(new Blob([u],{type:s.slice(5,s.indexOf(";"))}))}catch(e){return s}};
+$("tr").innerHTML=videos.map(v=>`<div class="slide">${v.src?`<video playsinline muted preload="auto"${v.poster?` poster="${v.poster}"`:""}></video>`:""}<span>${esc(v.t)}</span></div>`).join("");
+$("dt").innerHTML=videos.map((_,i)=>`<button aria-label="Slide ${i+1}"></button>`).join("");
+const slides=[...$("tr").children],dots=[...$("dt").children];let cur=0,vis=false,sound=false,tm;
+slides.forEach((s,i)=>{const v=s.querySelector("video");if(!v)return;const src=videos[i].src;v.src=mediaUrl(src);if(src.startsWith("data:"))v.onerror=()=>{v.onerror=null;v.src=src};v.loop=videos.length===1;v.onended=()=>go(cur+1)});
+function setSound(on){sound=on;slides.forEach(s=>{const v=s.querySelector("video");if(v)v.muted=!on});$("snd").textContent=on?"🔊 Sound on":"🔇 Tap for sound"}
+function play(){const v=slides[cur].querySelector("video");if(!v||!vis)return;v.muted=!sound;v.play().catch(()=>{v.muted=true;if(sound)setSound(false);v.play().catch(()=>{})})}
+function go(i){clearTimeout(tm);cur=(i+slides.length)%slides.length;$("tr").style.transform=`translateX(-${cur*100}%)`;dots.forEach((d,k)=>d.classList.toggle("on",k==cur));slides.forEach((s,k)=>{const v=s.querySelector("video");if(v&&k!=cur)v.pause()});const v=slides[cur].querySelector("video");if(v){v.currentTime=0;play()}else if(slides.length>1)tm=setTimeout(()=>go(cur+1),5000)}
+dots.forEach((d,i)=>d.onclick=()=>go(i));go(0);
+$("snd").onclick=()=>{setSound(!sound);if(sound)play()};
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)play();else slides.forEach(s=>{const v=s.querySelector("video");if(v)v.pause()})},{threshold:.35}).observe($("sl"));
+let armed=true;["pointerup","touchend","click","keydown"].forEach(ev=>addEventListener(ev,e=>{if(!armed||(e.target.closest&&e.target.closest("#snd")))return;armed=false;setSound(true);play()},{passive:true}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");e.target.querySelectorAll("[data-w]").forEach(b=>b.style.width=b.dataset.w+"%");e.target.querySelectorAll("[data-n]").forEach(n=>{const t=+n.dataset.n,d=+(n.dataset.d||0);let s=null;const f=ts=>{s=s||ts;const p=Math.min((ts-s)/1200,1);n.textContent=(t*p).toFixed(d);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%3)*90+"ms";io.observe(e)});
+addEventListener("scroll",()=>{const h=document.documentElement;$("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+const collegePhotos=[COLLEGE_IMG],schoolPhotos=[SCHOOL_IMG];
+const gl=(el,a,alt)=>{el.classList.toggle("one",a.length===1);el.innerHTML=a.map(s=>`<figure><img src="${s}" alt="${alt}" loading="lazy"></figure>`).join("")};
+gl($("gal"),collegePhotos,"Federal Government Degree College for Men, Peshawar");gl($("sgal"),schoolPhotos,"University Public School (UPS)");
+$("pimg1").src=SCHOOL_IMG;$("pimg2").src=COLLEGE_IMG;$("pimg3").src=UNI_IMG;gl($("ugal"),[UNI_IMG],"University of Peshawar");
+const lb=document.createElement("div");lb.id="lb";lb.innerHTML="<img alt=''>";document.body.appendChild(lb);
+document.addEventListener("click",e=>{const i=e.target.closest(".gal img,.zoom img,.pph img");if(!i)return;lb.firstChild.src=i.src;lb.classList.add("on")});lb.onclick=()=>lb.classList.remove("on");
+const mqH=["Web Development","Ethical Hacking","Cyber Security (CEH)","BS Computer Science","University of Peshawar","Customer Service","Problem Solving","Peshawar, Pakistan"].map(t=>`<span>${t}</span><b>✦</b>`).join("");
+$("mq").innerHTML=mqH+mqH;
+$("dlcv").onclick=async()=>{const name="Muhammad_Umair_CV.pdf";let blob;try{blob=await(await fetch(CV_PDF)).blob()}catch(e){window.open(CV_PDF,"_blank");return}
+try{const d=window.claude&&await claude.use("downloads");if(d){await d.save({filename:name,data:blob});return}}catch(e){if(e&&e.code==="declined")return}
+const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove()};
+const rootEl=document.documentElement,tg=$("tg");
+tg.setAttribute("aria-pressed",String(rootEl.dataset.theme==="light"));
+tg.onclick=()=>{const t=rootEl.dataset.theme==="light"?"dark":"light";rootEl.dataset.theme=t;tg.setAttribute("aria-pressed",String(t==="light"));try{localStorage.setItem("theme",t)}catch(e){}};
+(function(){var st=document.querySelector(".stage");if(!st||matchMedia("(pointer: coarse)").matches)return;
+st.addEventListener("mousemove",function(e){var r=st.getBoundingClientRect();st.style.setProperty("--mx",((e.clientX-r.left)/r.width-.5)*2);st.style.setProperty("--my",((e.clientY-r.top)/r.height-.5)*2)});
+st.addEventListener("mouseleave",function(){st.style.setProperty("--mx",0);st.style.setProperty("--my",0)})})();
+</script>
+</body>
+</html>
